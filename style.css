@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Press Start 2P", system-ui;
+    text-align: center;
+}
+
+#board {
+    background-color: rgba(183, 243, 238, 0.867);
+}
